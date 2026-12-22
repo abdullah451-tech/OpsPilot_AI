@@ -1,0 +1,5 @@
+INC001 | Server A | ERROR | CPU usage reached 95%
+INC002 | App Server | ERROR | Application stopped responding
+INC003 | Database Server | ERROR | Database connection timeout
+INC004 | Server B | WARNING | Disk usage reached 92%
+INC005 | Server C | WARNING | Memory usage reached 90%

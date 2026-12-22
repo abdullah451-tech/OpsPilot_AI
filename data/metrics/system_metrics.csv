@@ -1,0 +1,6 @@
+Incident_ID,CPU_Usage_Percent,Memory_Usage_Percent,Disk_Usage_Percent,Response_Time_ms
+INC001,95,72,60,850
+INC002,82,88,45,1200
+INC003,68,64,70,5000
+INC004,42,55,92,400
+INC005,50,90,58,900

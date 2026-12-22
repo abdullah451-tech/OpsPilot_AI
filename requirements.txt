@@ -1,0 +1,16 @@
+# OpsPilot AI dependencies
+
+streamlit
+pandas
+numpy
+matplotlib
+
+# RAG and vector search
+sentence-transformers
+faiss-cpu
+
+# Local LLM and agent workflow
+langchain
+langchain-ollama
+langgraph
+openai

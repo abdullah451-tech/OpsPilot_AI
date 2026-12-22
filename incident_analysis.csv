@@ -1,0 +1,6 @@
+Incident_ID,Incident_Name,Severity,Affected_System,Matched_Log,Diagnosis
+INC001,High CPU Usage,High,Server A,INC001 | Server A | ERROR | CPU usage reached 95%,Investigate resource-intensive processes.
+INC002,Application Crash,Critical,App Server,INC002 | App Server | ERROR | Application stopped responding,Investigate application errors and crashes.
+INC003,Database Failure,High,Database Server,INC003 | Database Server | ERROR | Database connection timeout,Check database connectivity and timeouts.
+INC004,Low Disk Space,Medium,Server B,INC004 | Server B | WARNING | Disk usage reached 92%,Investigate large files and storage usage.
+INC005,Memory Spike,Medium,Server C,INC005 | Server C | WARNING | Memory usage reached 90%,Investigate excessive memory consumption.

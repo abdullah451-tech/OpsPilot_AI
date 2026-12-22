@@ -1,0 +1,6 @@
+Incident_ID,Incident_Name,Severity,Recommendation
+INC002,Application Crash,Critical,Escalate immediately to the IT team
+INC001,High CPU Usage,High,Investigate and resolve urgently
+INC003,Database Failure,High,Investigate and resolve urgently
+INC004,Low Disk Space,Medium,Schedule maintenance and monitor
+INC005,Memory Spike,Medium,Schedule maintenance and monitor

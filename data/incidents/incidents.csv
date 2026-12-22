@@ -1,0 +1,6 @@
+Incident_ID,Incident_Name,Description,Severity,Affected_System
+INC001,High CPU Usage,CPU usage reached 95%,High,Server A
+INC002,Application Crash,Application stopped responding,Critical,App Server
+INC003,Database Failure,Database connection timeout,High,Database Server
+INC004,Low Disk Space,Storage usage reached 92%,Medium,Server B
+INC005,Memory Spike,Memory usage reached 90%,Medium,Server C

@@ -1,0 +1,16 @@
+Incident_ID,Incident_Name,Priority,Action,Runbook
+INC002,Application Crash,P1,Escalate immediately to IT team,"INCIDENT: Application Crash
+CAUSE: Application errors or unexpected failures.
+SOLUTION: Examine application logs and investigate the failure."
+INC001,High CPU Usage,P2,Assign to technical support team,"INCIDENT: High CPU Usage
+CAUSE: Resource-intensive background processes.
+SOLUTION: Identify the process and investigate its resource consumption."
+INC003,Database Failure,P2,Assign to technical support team,"INCIDENT: Database Failure
+CAUSE: Database connection timeout.
+SOLUTION: Check database availability and connection settings."
+INC004,Low Disk Space,P3,Schedule maintenance and monitor,"INCIDENT: Low Disk Space
+CAUSE: Excessive storage consumption.
+SOLUTION: Identify large files and review safe cleanup options."
+INC005,Memory Spike,P3,Schedule maintenance and monitor,"INCIDENT: Memory Spike
+CAUSE: Excessive memory consumption.
+SOLUTION: Identify memory-intensive processes and investigate them."

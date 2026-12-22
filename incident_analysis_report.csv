@@ -1,0 +1,6 @@
+Incident_ID,Incident_Name,Severity,Affected_System,Root_Cause,Recommended_Solution
+INC001,High CPU Usage,High,Server A,Resource-intensive background processes.,Identify the process and investigate its resource consumption.
+INC002,Application Crash,Critical,App Server,Application errors or unexpected failures.,Examine application logs and investigate the failure.
+INC003,Database Failure,High,Database Server,Database connection timeout.,Check database availability and connection settings.
+INC004,Low Disk Space,Medium,Server B,Excessive storage consumption.,Identify large files and review safe cleanup options.
+INC005,Memory Spike,Medium,Server C,Excessive memory consumption.,Identify memory-intensive processes and investigate them.
